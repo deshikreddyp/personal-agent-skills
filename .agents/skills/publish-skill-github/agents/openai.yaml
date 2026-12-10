@@ -1,0 +1,4 @@
+interface:
+  display_name: "Publish Skill to GitHub"
+  short_description: "Validate, commit, and publish Codex skills"
+  default_prompt: "Use $publish-skill-github to publish this completed skill to my GitHub skills repository."

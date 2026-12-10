@@ -13,6 +13,15 @@ Reusable workflows for scientific-computing post-processing, Slurm job preparati
 - `personal-study-notes`: concise notes with reasoning chains, key choices, and optional handwritten pages.
 - `tex-notes`: compact `short-note-tex` briefs and explanatory `long-note-tex` scientific documentation.
 - `update-skill`: modify a skill in this repo (or add a new one) and publish the change to GitHub.
+- `claude`: delegate scoped project work to Claude Code.
+- `latex-scientific-plot-style`: render scientific plots with LaTeX and PGFPlots.
+- `paper-writing`: draft and revise manuscripts and research proposals.
+- `publish-skill-github`: validate and publish completed skills to GitHub.
+- `spinal-transport-postprocess`: extract axial concentration and cord and root uptake from FEniCS snapshots.
+
+### Separately installed skills
+
+- `will-francis-humanizer`: install from [Will Francis’s Humanizer pack](https://willfrancis.com/how-to-stop-claude-writing-like-an-ai/). This checkout does not contain the bundle.
 
 ## Local use
 

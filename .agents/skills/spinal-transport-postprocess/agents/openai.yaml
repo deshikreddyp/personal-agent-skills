@@ -1,0 +1,4 @@
+interface:
+  display_name: "Spinal Transport Postprocess"
+  short_description: "Reduce spinal CSF transport snapshots"
+  default_prompt: "Use $spinal-transport-postprocess to extract axial concentrations and cord and root uptake from my FEniCS snapshots."

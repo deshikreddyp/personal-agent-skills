@@ -1,0 +1,41 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+
+\definecolor{primaryblue}{HTML}{3366AA}
+\definecolor{comparisongray}{HTML}{777777}
+
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[
+  width=11.5cm,
+  height=7.0cm,
+  title={Scientific response},
+  title style={font=\large\bfseries},
+  xlabel={Parameter, $E$ ($\mathrm{kPa}$)},
+  ylabel={Response, $Y$ ($\mathrm{unit}$)},
+  xmode=log,
+  log basis x=10,
+  xmin=0.01,
+  xmax=1000,
+  xtick={0.01,0.1,1,10,100,1000},
+  xticklabels={$0.01$,$0.1$,$1$,$10$,$100$,$1000$},
+  grid=major,
+  grid style={gray!20},
+  tick label style={font=\small},
+  label style={font=\normalsize},
+  legend style={font=\small,at={(0.02,0.98)},anchor=north west},
+]
+\addplot[comparisongray,dashed,thin]
+  table[x=parameter,y=comparator,col sep=comma] {plot_data.csv};
+\addlegendentry{Idealized comparator}
+\addplot[primaryblue,very thick]
+  table[x=parameter,y=primary,col sep=comma] {plot_data.csv};
+\addlegendentry{Primary result}
+\addplot[black!45,dotted] coordinates {(50,1e-3) (50,1e3)};
+\end{axis}
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Writing"
+  short_description: "Concise, evidence-led scientific writing"
+  default_prompt: "Use $paper-writing to revise this section in active, direct scientific prose."

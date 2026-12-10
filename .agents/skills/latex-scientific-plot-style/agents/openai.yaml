@@ -1,0 +1,5 @@
+interface:
+  display_name: "LaTeX Scientific Plot Style"
+  short_description: "Create clean publication-style PGFPlots figures"
+  brand_color: "#3366AA"
+  default_prompt: "Use $latex-scientific-plot-style to plot this scientific dataset with LaTeX labels."
